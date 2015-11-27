@@ -94,6 +94,8 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
 ```
   gpg --gen-key
 ```
+  
+  store the password in /var/gensys/gpg_passphrase
 
 * Test!
 
