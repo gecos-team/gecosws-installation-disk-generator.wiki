@@ -20,65 +20,85 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
 
     Search http://archive.ubuntu.com/ubuntu/pool/main/d/debootstrap/
 
+```
     wget http://archive.ubuntu.com/ubuntu/pool/main/d/debootstrap/debootstrap_1.0.72ubuntu1_all.deb (example)
-
     dpkg -i debootstrap_1.0.72ubuntu1_all.deb (example)
 
 * Download configuration from GitHub repository (19Mb):
   (download the zip file or clone the repository)
 
+```
     wget https://github.com/gecos-team/gecosws-installation-disk-generator/archive/master.zip
-
     unzip master.zip
-
     cd gecosws-installation-disk-generator-master/config
+```
 
 * Copy unzipped files to /etc/
 
+```
     cp etc/apt/sources.list.d/* /etc/apt/sources.list.d
     cp etc/apt/trusted.gpg.d/* /etc/apt/trusted.gpg.d
     cp etc/freight* /etc/
     cp etc/sudoers /etc/
+```
 
 * Install freight
 
+```
     apt-get update
     apt-get install freight
+```
 
 * Copy gcs files to /etc and /usr
+
+```
     cp -r etc/gcs /etc/
     cp -r usr/share/gcs /usr/share/
     cp usr/bin/* /usr/bin/
+```
 
 * Copy keyring files to /usr/share
 
+```
     cp usr/share/keyrings/* /usr/share/keyrings/
-
+```
 * Copy git scripts to /usr/share
 
+```
     cp usr/local/bin/* /usr/local/bin/
+```
 
 * Create a new user "gensys"
 
+```
     adduser gensys --home /var/gensys
+```
 
 * Copy some unzipped files to /var/gensys/
 
+```
     cp var/gensys/* /var/gensys/
+```
 
 * Generate cowbuilder files
     
+```
    cowbuilder --create --distribution trusty --components "main universe" --basepath /var/gensys/cowbuilder/base-trusty.cow --mirror http://v2.gecos.guadalinex.org/ubuntu --debootstrapopts --keyring=/usr/share/keyrings/ubuntu-archive-keyring.gpg
+```
 
 * Login as "gensys" user
 
 * Generate gpg keys
   
+```
   gpg --gen-key
+```
 
 * Test!
 
+```
     ./testsys/start
+```
 
     Got errors? Probably you need to change ownership to "gensys" in every file under /var/gensys
 
