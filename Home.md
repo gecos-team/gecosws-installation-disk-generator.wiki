@@ -101,7 +101,7 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
     ./testsys/start
 ```
 
-    Got errors? Probably you need to change ownership to "gensys" in every file under /var/gensys
+Got errors? Probably you need to change ownership to "gensys" in every file under /var/gensys
 
 * Open http://YOURSERVER:8010 in your browser
 
