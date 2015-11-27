@@ -3,7 +3,7 @@
 Follow these steps to deploy a machine that:
 
 * Creates packages for your distribution from source code in GitHub
-* Builds installation disks with a Linux system.
+* Builds installation disks with a Linux system, like GECOS v2.
 
 ## Steps:
 
@@ -17,14 +17,18 @@ Follow these steps to deploy a machine that:
 * Download and install a debootstrap package that includes a base for the distribution we want to generate (ubuntu-trusty)
 
     Search http://archive.ubuntu.com/ubuntu/pool/main/d/debootstrap/
+
     wget http://archive.ubuntu.com/ubuntu/pool/main/d/debootstrap/debootstrap_1.0.72ubuntu1_all.deb (example)
-    dpgkg -i debootstrap_1.0.72ubuntu1_all.deb
+
+    dpkg -i debootstrap_1.0.72ubuntu1_all.deb (example)
 
 * Download configuration from GitHub repository (19Mb):
   (download the zip file or clone the repository)
 
     wget https://github.com/gecos-team/gecosws-installation-disk-generator/archive/master.zip
+
     unzip master.zip
+
     cd gecosws-installation-disk-generator-master/config
 
 * Copy unzipped files to /etc/
