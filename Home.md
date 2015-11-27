@@ -7,13 +7,15 @@ Follow these steps to deploy a machine that:
 
 ## Steps:
 
-* Install a fresh minimal Debian 7 64bits and configure networking properly (this server needs Internet access and your workstation will need web access to this server as well)
+* Install a fresh minimal Debian 7 (wheezie) 64bits and configure networking properly (this server needs Internet access and your workstation will need web access to this server as well)
 
 * Install these packages from official repositories: 
 
-    apt-get update
-    apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev python-yaml
-
+```
+apt-get update
+apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev python-yaml
+```
+ 
 * Download and install a debootstrap package that includes a base for the distribution we want to generate (ubuntu-trusty)
 
     Search http://archive.ubuntu.com/ubuntu/pool/main/d/debootstrap/
@@ -79,4 +81,7 @@ Follow these steps to deploy a machine that:
     ./testsys/start
 
     Got errors? Probably you need to change ownership to "gensys" in every file under /var/gensys
+
+* Open http://YOURSERVER:8010 in your browser
+
 
