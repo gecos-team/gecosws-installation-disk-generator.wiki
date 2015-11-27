@@ -23,6 +23,7 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
 ```
     wget http://archive.ubuntu.com/ubuntu/pool/main/d/debootstrap/debootstrap_1.0.72ubuntu1_all.deb (example)
     dpkg -i debootstrap_1.0.72ubuntu1_all.deb (example)
+```
 
 * Download configuration from GitHub repository (19Mb):
   (download the zip file or clone the repository)
