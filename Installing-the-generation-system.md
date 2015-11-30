@@ -7,6 +7,11 @@ Follow these steps to deploy a machine that:
 
 ## Steps:
 
+* Find a server (real or virtual) with these minimal hardware requirements:
+  * RAM: 1Gb
+  * HD: 10Gb 
+  * CPU: 1 proc i686 compatible 64bits
+
 * Install a fresh minimal Debian 7 (wheezie) 64bits and configure networking properly (this server needs Internet access and your workstation will need web access to this server as well)
 
 * Install these packages from official repositories: 
