@@ -4,8 +4,8 @@ GECOS installation disk is part of the GECOS platform. This disk includes a basi
 
 To generate your own customized versions of this installation disk you will need to:
 
-1. [Installing the generation system](Install the generation system)
-2. [Building your own packages](Build your own packages)
-3. [Generating the disk](Generate the disk)
+1. [Install the generation system](Installing the generation system)
+2. [Build your own packages](Building your own packages)
+3. [Generate the disk](Generating the disk)
 
 
