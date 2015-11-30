@@ -1,4 +1,16 @@
-# Installation Guide
+# Generating a GECOS installation disk
+
+GECOS installation disk is part of the GECOS platform. This disk includes a basic operative system and is installed in workstations which are connected and managed from the Control Center.
+
+To generate your own customized versions of this installation disk you will need to:
+
+1. [Install the generation system](Install the generation system)
+2. [Build your own packages](Build your own packages)
+3. [Generate the disk](Generate the disk)
+
+
+
+# Installing the generation system
 
 Follow these steps to deploy a machine that:
 
