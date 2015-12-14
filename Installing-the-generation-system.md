@@ -58,7 +58,7 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
 * Copy gcs files to /etc and /usr
 
 ```
-    cp -r etc/gcs /etc/
+    cp -r etc/gcs.conf /etc/
     cp -r usr/share/gcs /usr/share/
     cp usr/bin/* /usr/bin/
 ```
@@ -83,7 +83,7 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
 * Copy some unzipped files to /var/gensys/
 
 ```
-    cp var/gensys/* /var/gensys/
+    cp -r var/gensys/* /var/gensys/
 ```
 
 * Generate cowbuilder files
