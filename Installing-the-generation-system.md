@@ -89,7 +89,7 @@ apt-get install buildbot live-build git pbuilder cowbuilder cdbs python-all-dev 
 * Generate cowbuilder files
     
 ```
-   cowbuilder --create --distribution trusty --components "main universe" --basepath /var/gensys/cowbuilder/base-trusty.cow --mirror http://v2.gecos.guadalinex.org/ubuntu --debootstrapopts --keyring=/usr/share/keyrings/ubuntu-archive-keyring.gpg
+   sudo cowbuilder --create --distribution trusty --components "main universe" --basepath /var/gensys/cowbuilder/base-trusty.cow --mirror http://v2.gecos.guadalinex.org/ubuntu --debootstrapopts --keyring=/usr/share/keyrings/ubuntu-archive-keyring.gpg
 ```
 
 * Login as "gensys" user
